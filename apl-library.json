@@ -1,0 +1,20 @@
+{
+  "name": "peewee",
+  "package": "peewee",
+  "version": "1.0.0",
+  "title": "مكتبة peewee — قواعد البيانات ORM للغة APL",
+  "description": "قواعد البيانات ORM. كلمات عربية للغة APL تلف حزمة peewee.",
+  "entry": "peewee_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "peewee"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "peewee"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-peewee"
+}
