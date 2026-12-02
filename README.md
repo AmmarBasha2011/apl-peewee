@@ -24,7 +24,7 @@ pip install peewee
 
 ## الكلمات اللي بتضيفها
 
-**805 عنصراً عربياً** (الدوال: 787، الثوابت: 18).
+**802 عنصراً عربياً** (الدوال: 784، الثوابت: 18).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -268,7 +268,6 @@ pip install peewee
 | `بيوي_تاريخ_وقت_فيلد_إلى_تيميستامب` | `peewee.DateTimeField.to_timestamp` | دالة |
 | `بيوي_تاريخ_وقت_فيلد_ادابت` | `peewee.DateTimeField.adapt` | دالة |
 | `بيوي_تاريخ_وقت_فيلد_ترونكات` | `peewee.DateTimeField.truncate` | دالة |
-| `بيوي_تاريخ_ووقت_ادابتير` | `peewee.datetime_adapter` | دالة |
 | `بيوي_تشيك` | `peewee.Check` | دالة |
 | `بيوي_تيميستامب_فيلد` | `peewee.TimestampField` | دالة |
 | `بيوي_تيميستامب_فيلد_بيثون_قيمة` | `peewee.TimestampField.python_value` | دالة |
@@ -609,8 +608,6 @@ pip install peewee
 | `بيوي_كونتيكست_كولومن_رتّب_مفتاح` | `peewee.Context.column_sort_key` | دالة |
 | `بيوي_كونتيكست_كويري` | `peewee.Context.query` | دالة |
 | `بيوي_كونتيكست_ليتيرال` | `peewee.Context.literal` | دالة |
-| `بيوي_كونفيرت_تاريخ` | `peewee.convert_date` | دالة |
-| `بيوي_كونفيرت_تيميستامب` | `peewee.convert_timestamp` | دالة |
 | `بيوي_كونيكتيون_كونتيكست` | `peewee.ConnectionContext` | دالة |
 | `بيوي_كويري` | `peewee.Query` | دالة |
 | `بيوي_كويري_إلى_نص` | `peewee.query_to_string` | دالة |
