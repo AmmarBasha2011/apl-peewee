@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة peewee للغة APL
 
 قواعد البيانات ORM. كلمات عربية للغة APL تلف حزمة Python الحقيقية `peewee`.
